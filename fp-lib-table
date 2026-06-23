@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "fPCBFootprintLibrary")(type "KiCad")(uri "${KIPRJMOD}/fPCB_footprint/fPCBFootprintLibrary.pretty")(options "")(descr ""))
+)
